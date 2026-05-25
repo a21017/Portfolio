@@ -16,7 +16,7 @@ export function Hero() {
             product feeling fast and reliable.
           </p>
           <div className="hero-ctas">
-            <a className="btn btn-primary" href="#services">
+            <a className="btn btn-primary" href="#work">
               See our work
               <ArrowRight />
             </a>
@@ -27,9 +27,14 @@ export function Hero() {
           <div className="hero-stats">
             <div className="stat">
               <span className="num">Responsive</span>
-              <span className="lab">Compatible on every device</span>
+              <span className="lab">Built for every device</span>
+            </div>
+            <div className="stat">
+              <span className="num">Fast Delivery</span>
+              <span className="lab">Usually within 2-4 weeks</span>
             </div>
           </div>
+
         </Reveal>
 
         <Reveal className="hero-visual">

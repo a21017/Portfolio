@@ -4,9 +4,9 @@ import { ArrowRight, Eyebrow } from './Icons'
 const services = [
   {
     color: 'cyan' as const,
-    title: 'Business Process Automation',
-    desc: 'Automate repetitive tasks and workflows to reduce manual work by 80%+ — across ops, finance, and back-office.',
-    features: ['24/7 consistent execution', 'Real-time monitoring & alerts', 'Seamless integration with your stack'],
+    title: 'UI Design',
+    desc: 'Clean, on-brand layouts that help visitors understand your offer and take action with confidence.',
+    features: ['Consistent visual style', 'Clear page structure', 'Mobile-friendly screens'],
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
         <rect x="3" y="3" width="7" height="7" rx="1.5" />
@@ -18,9 +18,9 @@ const services = [
   },
   {
     color: 'purple' as const,
-    title: 'Personalized AI Solutions',
-    desc: 'Custom-built AI tailored to your specific business needs. We start from your data and your workflows, not someone else\'s template.',
-    features: ['No template solutions', 'Scalable & adaptable', 'Seamless integration'],
+    title: 'UX & Product Design',
+    desc: 'Thoughtful user journeys built around how your customers actually browse, compare, and convert.',
+    features: ['User-friendly flows', 'Wireframes and prototypes', 'Design tailored to your business'],
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
         <path d="M9 3h2a2 2 0 0 1 2 2v2h2a2 2 0 0 1 2 2v2h2v6h-6v-2a2 2 0 0 0-4 0v2H3V9h2V7a2 2 0 0 1 2-2h2V3z" />
@@ -29,9 +29,9 @@ const services = [
   },
   {
     color: 'blue' as const,
-    title: 'Agentic AI Integration',
-    desc: 'Autonomous AI agents that make intelligent decisions 24/7 — with the guardrails, observability, and escalation paths your team needs.',
-    features: ['Intelligent decision-making', 'Continuous optimization', 'Enterprise-grade reliability'],
+    title: 'End-to-End Development',
+    desc: 'Reliable, responsive builds that look sharp and feel smooth on phones, tablets, and desktop.',
+    features: ['Responsive layouts', 'Fast page loading', 'Easy to maintain'],
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
         <rect x="4" y="7" width="16" height="12" rx="3" />
@@ -49,10 +49,10 @@ export function Services() {
       <div className="wrap">
         <Reveal className="section-head">
           <Eyebrow>Services</Eyebrow>
-          <h2>Three ways we ship measurable AI for SMBs.</h2>
+          <h2>Three ways we help you look great and work better online.</h2>
           <p className="lead">
-            Each engagement is custom-scoped, fixed-price, and tied to a metric your business already tracks. No template
-            work, no platform lock-in.
+            Every project is shaped around your brand and your customers — with clear design, simple journeys, and a
+            site that works well on every device.
           </p>
         </Reveal>
 

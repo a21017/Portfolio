@@ -1,7 +1,6 @@
 const pillars = [
   {
     title: 'Clear design',
-    desc: 'A polished look that fits your brand.',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
         <rect x="3" y="3" width="18" height="18" rx="3" />
@@ -11,7 +10,6 @@ const pillars = [
   },
   {
     title: 'Easy to use',
-    desc: 'Straightforward paths for your visitors.',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
         <path d="M12 3v18M3 12h18" />
@@ -21,7 +19,6 @@ const pillars = [
   },
   {
     title: 'Fast & reliable',
-    desc: 'Quick on every device.',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
         <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
@@ -33,11 +30,18 @@ const pillars = [
 export function HeroVisual() {
   return (
     <div className="viz-pad">
+      <div className="hero-visual-ambient" aria-hidden>
+        <span className="hero-orb hero-orb-1" />
+        <span className="hero-orb hero-orb-2" />
+      </div>
+      <div className="hero-visual-scan" aria-hidden />
+
       <div className="hero-preview-bar">
         <span className="dotsm" />
         <span className="dotsm" />
         <span className="dotsm cy" />
         <span className="hero-preview-title">Homepage preview</span>
+        <span className="hero-preview-live">Live</span>
       </div>
 
       <div className="hero-preview">
@@ -58,19 +62,14 @@ export function HeroVisual() {
         </div>
 
         <div className="hero-pillars">
-          {pillars.map((item) => (
-            <div key={item.title} className="hero-pillar">
+          {pillars.map((item, i) => (
+            <div key={item.title} className="hero-pillar" style={{ animationDelay: `${0.15 + i * 0.12}s` }}>
               <div className="hero-pillar-icon">{item.icon}</div>
-              <div>
-                <b>{item.title}</b>
-                <p>{item.desc}</p>
-              </div>
+              <b>{item.title}</b>
             </div>
           ))}
         </div>
       </div>
-
-      <p className="hero-preview-foot">Design, usability, and speed — considered from day one.</p>
     </div>
   )
 }

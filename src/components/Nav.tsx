@@ -5,7 +5,9 @@ const navLinks = [
   { href: '#services', label: 'Services' },
   { href: '#process', label: 'Process' },
   { href: '#tools', label: 'Tools' },
+  { href: '#work', label: 'Our work' },
   { href: '#why', label: 'Why us' },
+  { href: '#team', label: 'Team' },
 ]
 
 export function Nav() {
@@ -17,7 +19,7 @@ export function Nav() {
     <header className="nav">
       <div className="wrap nav-inner">
         <a className="brand" href="#top" onClick={closeMenu}>
-          <BrandMark /> CatalystAI
+          <BrandMark /> CatalystUI
         </a>
         <nav className="nav-links">
           {navLinks.map((link) => (

@@ -6,6 +6,8 @@ const quickLinks = [
   { href: '#top', label: 'Home' },
   { href: '#services', label: 'Services' },
   { href: '#tools', label: 'Tools' },
+  { href: '#work', label: 'Our work' },
+  { href: '#team', label: 'Team' },
   { href: '#cta', label: 'Contact' },
 ]
 
@@ -26,7 +28,7 @@ export function Footer() {
         <div className="footer-grid">
           <div>
             <div className="footer-brand">
-              <BrandMark /> CatalystAI
+              <BrandMark /> CatalystUI
             </div>
             <p className="footer-blurb">
               Agentic AI & automation for small and medium businesses. Built with care, shipped with rigor.
@@ -59,18 +61,7 @@ export function Footer() {
               ))}
             </ul>
           </div>
-          <div>
-            <h5>Contact</h5>
-            <ul>
-              <li>
-                <a href="mailto:hello@catalystai.com">hello@catalystai.com</a>
-              </li>
-              <li>
-                <a href="tel:+15555550199">+1 (555) 555-0199</a>
-              </li>
-              <li>Remote · Worldwide</li>
-            </ul>
-          </div>
+
           <div>
             <h5>Newsletter</h5>
             <p style={{ fontSize: 13.5, color: '#94a3b8', margin: 0 }}>Stay updated on AI automation trends.</p>
@@ -81,7 +72,7 @@ export function Footer() {
           </div>
         </div>
         <div className="foot-base">
-          <span>© 2026 CatalystAI. All rights reserved.</span>
+          <span>© 2026 CatalystUI. All rights reserved.</span>
           <div style={{ display: 'flex', gap: 18 }}>
             <a href="#">Privacy policy</a>
             <a href="#">Terms of service</a>

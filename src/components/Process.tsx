@@ -69,7 +69,7 @@ export function Process() {
       <div className="wrap">
         <Reveal className="section-head">
           <Eyebrow>How it works</Eyebrow>
-          <h2>From first call to live agent — in five focused steps.</h2>
+          <h2>From first call to complete solution — in five focused steps.</h2>
           <p className="lead">
             Most engagements ship in 2–4 weeks. You&apos;ll know exactly what we&apos;re working on, why, and what&apos;s
             next at every stage.

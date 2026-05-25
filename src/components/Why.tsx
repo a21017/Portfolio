@@ -51,8 +51,8 @@ export function Why() {
     <section className="why" id="why">
       <div className="wrap">
         <Reveal className="section-head">
-          <Eyebrow>Why CatalystAI</Eyebrow>
-          <h2>Small team, senior work, no hand-offs.</h2>
+          <Eyebrow>Why CatalystUI</Eyebrow>
+          <h2>Small team, professional approach, quality work.</h2>
           <p className="lead">
             A small senior team that ships agentic AI in production — not a sales org that sub-contracts the build.
           </p>

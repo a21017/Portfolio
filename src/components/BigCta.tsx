@@ -1,39 +1,33 @@
+import { useState } from 'react'
 import { ArrowRight } from './Icons'
 
 export function BigCta() {
+  const [isOpen, setIsOpen] = useState(false)
+
   return (
     <section className="bigcta" id="cta">
       <div className="wrap">
-        <span
-          className="eyebrow"
-          style={{
-            background: 'rgba(255,255,255,.06)',
-            borderColor: 'rgba(255,255,255,.16)',
-            color: '#cbd5e1',
-          }}
-        >
-          <span className="dot" />
-          Free 30-min consultation
-        </span>
+
         <h2 style={{ marginTop: 6 }}>Ready to transform your business?</h2>
         <p>
-          Join hundreds of SMBs automating their operations with AI. Tell us what&apos;s eating your team&apos;s time —
-          we&apos;ll come back with a proposal in 48 hours.
+          Elevate your user experience with stunning UI design and lightning-fast performance. Let us build interfaces that not only look beautiful but perform flawlessly.
         </p>
-        <div className="bigcta-ctas">
-          <a className="btn btn-primary" href="#">
-            Schedule free consultation
-            <ArrowRight />
-          </a>
-          <a className="btn btn-outline-light" href="#services">
-            View our services
-          </a>
+        <div className="bigcta-ctas" style={{ flexDirection: 'column', alignItems: 'center' }}>
+          <button className="btn btn-primary" onClick={() => setIsOpen(!isOpen)} style={{ border: 'none', cursor: 'pointer', fontFamily: 'inherit' }}>
+            Contact us
+            <span style={{ display: 'inline-flex', transform: isOpen ? 'rotate(90deg)' : 'rotate(0deg)', transition: 'transform 0.2s ease' }}>
+              <ArrowRight />
+            </span>
+          </button>
+          
+          {isOpen && (
+            <div style={{ marginTop: '24px', padding: '24px', background: 'rgba(255,255,255,0.03)', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.08)', width: '100%', maxWidth: '400px', textAlign: 'center' }}>
+              <p style={{ margin: '0 0 8px 0', color: '#f8fafc', fontSize: '1.1rem' }}>anushka.shrivastavaa@gmail.com</p>
+              <p style={{ margin: '0', color: '#94a3b8' }}>+91 966 084 8639</p>
+            </div>
+          )}
         </div>
-        <div className="meta">
-          <span>● No obligation</span>
-          <span>● Reply within 24h</span>
-          <span>● Fixed-price proposals</span>
-        </div>
+
       </div>
     </section>
   )
