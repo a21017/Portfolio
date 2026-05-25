@@ -25,8 +25,8 @@ export function BigCta() {
             Schedule free consultation
             <ArrowRight />
           </a>
-          <a className="btn btn-outline-light" href="#cases">
-            View more case studies
+          <a className="btn btn-outline-light" href="#services">
+            View our services
           </a>
         </div>
         <div className="meta">

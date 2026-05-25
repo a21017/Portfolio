@@ -3,18 +3,18 @@ import { Eyebrow } from './Icons'
 
 type Tool = { glyph: string; name: string; meta: string; g1: string; g2: string }
 
-const agenticTools: Tool[] = [
-  { glyph: 'AI', name: 'Claude API', meta: 'reasoning · tool-use', g1: '#d97757', g2: '#7c3aed' },
-  { glyph: 'LC', name: 'LangChain', meta: 'orchestration', g1: '#10b981', g2: '#0ea5e9' },
-  { glyph: 'AG', name: 'AutoGen', meta: 'multi-agent', g1: '#3b82f6', g2: '#06b6d4' },
-  { glyph: 'CR', name: 'CrewAI', meta: 'role-based agents', g1: '#f97316', g2: '#7c3aed' },
+const designTools: Tool[] = [
+  { glyph: 'Fg', name: 'Figma', meta: 'Layouts and prototypes', g1: '#a259ff', g2: '#7c3aed' },
+  { glyph: 'Ux', name: 'User research', meta: 'Interviews and feedback', g1: '#06b6d4', g2: '#3b82f6' },
+  { glyph: 'Pr', name: 'Prototyping', meta: 'Click-through flows', g1: '#f97316', g2: '#ea4b71' },
+  { glyph: 'Ds', name: 'Design systems', meta: 'Consistent look and feel', g1: '#10b981', g2: '#0ea5e9' },
 ]
 
-const automationTools: Tool[] = [
-  { glyph: 'n8', name: 'n8n', meta: 'self-hosted flows', g1: '#ea4b71', g2: '#0ea5e9' },
-  { glyph: 'Zp', name: 'Zapier', meta: 'SaaS connectors', g1: '#ff7a59', g2: '#f59e0b' },
-  { glyph: 'Mk', name: 'Make', meta: 'visual scenarios', g1: '#7c3aed', g2: '#3b82f6' },
-  { glyph: '{ }', name: 'Custom Solutions', meta: 'your stack, your terms', g1: '#0f172a', g2: '#06b6d4' },
+const buildTools: Tool[] = [
+  { glyph: 'Re', name: 'React', meta: 'Interactive interfaces', g1: '#22d3ee', g2: '#3b82f6' },
+  { glyph: 'Nx', name: 'Next.js', meta: 'Fast, modern websites', g1: '#0f172a', g2: '#64748b' },
+  { glyph: 'Tw', name: 'Tailwind CSS', meta: 'Clean, responsive styling', g1: '#06b6d4', g2: '#7c3aed' },
+  { glyph: 'Vc', name: 'Vercel', meta: 'Reliable launches', g1: '#0f172a', g2: '#94a3b8' },
 ]
 
 function ToolGrid({ tools }: { tools: Tool[] }) {
@@ -40,32 +40,32 @@ export function Tools() {
     <section className="tools" id="tools">
       <div className="wrap">
         <Reveal className="section-head">
-          <Eyebrow>Tools & technologies</Eyebrow>
-          <h2>The frameworks and platforms we use, every day.</h2>
+          <Eyebrow>Tools & skills</Eyebrow>
+          <h2>The tools behind thoughtful digital experiences.</h2>
           <p className="lead">
-            We pick boring infrastructure where it makes sense and the cutting edge where it earns its keep. Either way
-            you get something that lasts.
+            From early sketches to launch, we use proven tools to design with clarity, build with care, and deliver
+            products your customers can use with confidence.
           </p>
         </Reveal>
 
         <div className="tools-grid">
           <Reveal className="tools-col">
             <h3>
-              Agentic AI Frameworks <span className="pill">we master</span>
+              Design &amp; UX <span className="pill">how we plan</span>
             </h3>
-            <ToolGrid tools={agenticTools} />
+            <ToolGrid tools={designTools} />
           </Reveal>
 
           <Reveal className="tools-col">
             <h3>
-              Automation Platforms <span className="pill">we specialize in</span>
+              Build &amp; launch <span className="pill">how we ship</span>
             </h3>
-            <ToolGrid tools={automationTools} />
+            <ToolGrid tools={buildTools} />
           </Reveal>
         </div>
 
         <Reveal className="tools-tag" style={{ marginTop: 48 }}>
-          — <b>We master the tools that power modern AI automation.</b> —
+          — <b>Trusted tools for design you can see and experiences that feel right.</b> —
         </Reveal>
       </div>
     </section>

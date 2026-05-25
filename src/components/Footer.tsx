@@ -6,7 +6,6 @@ const quickLinks = [
   { href: '#top', label: 'Home' },
   { href: '#services', label: 'Services' },
   { href: '#tools', label: 'Tools' },
-  { href: '#cases', label: 'Case studies' },
   { href: '#cta', label: 'Contact' },
 ]
 
